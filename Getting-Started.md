@@ -2,18 +2,18 @@ Welcome to the fluffy-octo-chainsaw wiki!
 
 ***
 # Sharing and Project Coordination
-We use GitHub to share computer codes and track project progression.  Register for Github and setup your two-factor authentication (you can use Duo, which is what Duquesne uses for two-factor authentication, so you will not need another app).
+We use GitHub to share computer codes and track project progression.  Register for Github and setup your two-factor authentication (you can use Duo, which is what Duquesne uses for two-factor authentication, so you will not need another app).  
 [https://github.com/](https://github.com/)
 
 # Software
 ## Getting Your Computer Ready
-It's not as straight-forward to simply start downloading programs.  Programs must be installed in a logical manner so that you can easily reference them.  This is particularly important for Git and RStudio and the libraries used by QGIS.  Some care should also be used in the installation of the USGS programs.
+It's not as straight-forward to simply start downloading programs.  Programs must be installed in a logical manner so that you can easily reference them.  This is particularly important for Git and RStudio and the libraries used by QGIS.  Some care should also be used in the installation and folder/directory placement of the USGS programs.
 ### XCode (full install, MacOS only)
-
+Apple's XCode includes may tools that will be used for 
 ### Homebrew
 
-###Git
-
+### Git
+https://happygitwithr.com/install-git.html
 ## Programming and Data Analytics
 ### R/RStudio
 R is a programming language that was originally developed around statistical analysis.  It has quickly become the preeminent scientific data analysis tool in the world.  ﻿﻿﻿﻿﻿﻿R is a language and, for this class, it is unrealistic to operate purely from the command line.  RStudio is a GUI, or graphical user interface, and it makes R unbelievably powerful.  If you have used Matlab in the past, you will be very comfortable with the RStudio interface.

@@ -1,4 +1,3 @@
-Welcome to the fluffy-octo-chainsaw wiki!
 This wiki page discusses getting your computer ready for data analysis and modeling
 ***
 # Sharing and Project Coordination

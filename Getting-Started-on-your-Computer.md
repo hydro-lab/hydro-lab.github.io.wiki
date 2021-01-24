@@ -11,7 +11,9 @@ Apple's XCode includes may tools that will be used for a variety of tasks.  Spec
 ### Homebrew
 Homebrew is a program that allows you to easily install programs for MacOS or Linux.  It is uniquely important when you want to install or update a small software package that will allow you to do something else.  Most of these other programs you may think, why didn't that just come already installed in the operating system?  The answer, of course, is that most people don't use computers for programming and data analytics.  You can also get the GCC (see below) via Homebrew.  Get Homebrew installation instructions at: [https://brew.sh/](https://brew.sh/).  
 ### Git
-Git comes with the Command Line Tools but you can also install it directly if you are using Windows.  This software is needed to take advantage of all GitHub has to offer.  A great tutorial has already been written for Git, visit: [https://happygitwithr.com/install-git.html](https://happygitwithr.com/install-git.html).  
+Git comes with the Command Line Tools but you can also install it directly if you are using Windows.  This software is needed to take advantage of all GitHub has to offer.  
+Download and install Git from [https://git-scm.com/](https://git-scm.com/)  
+A great tutorial has already been written for Git, visit: [https://happygitwithr.com/install-git.html](https://happygitwithr.com/install-git.html).  
 ## Programming and Data Analytics
 ### R/RStudio
 R is a programming language that was originally developed around statistical analysis.  It has quickly become the preeminent scientific data analysis tool in the world.  ﻿﻿﻿﻿﻿﻿R is a language and, for this class, it is unrealistic to operate purely from the command line.  RStudio is a GUI, or graphical user interface, and it makes R unbelievably powerful.  If you have used Matlab in the past, you will be very comfortable with the RStudio interface.  

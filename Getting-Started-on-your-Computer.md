@@ -38,6 +38,6 @@ https://www.hec.usace.army.mil/software/hec-hms/
 
 https://www.usgs.gov/mission-areas/water-resources/science/modflow-and-related-programs?qt-science_center_objects=0#qt-science_center_objects
 ## Chemical Equilibrium Model: Minteq  
-Minteq is a chemical equilibrium software developed by the USEPA; however, it was developed without a graphical user interface (GUI).  Luckily, someone has developed a GUI for Minteq and made if freely available.  It requires Windows.  
+Minteq is a chemical equilibrium software developed by the USEPA; however, it was developed without a graphical user interface (GUI).  Luckily, someone has developed a GUI for Minteq and made it freely available.  It requires Windows.  
 [https://vminteq.lwr.kth.se/](https://vminteq.lwr.kth.se/)  
 If you would like to learn more about Minteq, visit the EPA website: https://www.epa.gov/ceam/minteqa2-equilibrium-speciation-model.  

@@ -8,6 +8,6 @@ We are moving away from the former Blackboard site and to this project-based sys
 Alternate Fridays at 10:00 am
 
 # Lab Management
-## Safety Data Sheets
-[Fisher Database](https://www.fishersci.com/us/en/catalog/search/sdshome.html)
-[Lab inventory SDSs](https://duq.box.com/s/7tsi7zsttxt1rnrc97ljvwotnmend6ce)
+## Safety Data Sheets  
+- [Fisher Database](https://www.fishersci.com/us/en/catalog/search/sdshome.html)  
+- [Lab inventory SDSs](https://duq.box.com/s/7tsi7zsttxt1rnrc97ljvwotnmend6ce)  

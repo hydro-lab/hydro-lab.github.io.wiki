@@ -27,7 +27,10 @@ Please note that there are many different documentation sites for R.  The most r
 * https://www.datacamp.com/
 * https://stat.ethz.ch/
 * https://www.r-bloggers.com/
-These are not links because often the most efficient way to find what you need is to search specific syntax or errors that you get.  It may be sufficient that you review stack overflow and move on.  These sites are meant to be things that you look for to evaluate reliable sources.  
+These are not links because often the most efficient way to find what you need is to search specific syntax or errors that you get.  It may be sufficient that you review stack overflow and move on.  These sites are meant to be things that you look for to evaluate reliable sources.  For citations:
+- R Core Team (2013). R: A language and environment for statistical computing. R Foundation for Statistical Computing, Vienna, Austria. ISBN 3-900051-07-0, URL: http://www.R-project.org/.  
+- R Core Team (2014). R: A language and environment for statistical computing. R Foundation for Statistical Computing, Vienna, Austria. URL http://www.R-project.org/  
+- More citation information: [https://www.r-bloggers.com/2018/06/its-easy-to-cite-and-reference-r/](https://www.r-bloggers.com/2018/06/its-easy-to-cite-and-reference-r/).  
 ### Fortran/C++ (GCC)
 The Gnu Compiler Collection (GCC) contains compilers for common programming languages such as Fortran, C, and C++.  These compilers have been bundled in Mac's XCode Developer Tools, but they may be out of date.  To update them, visit the Gnu project: [https://gcc.gnu.org/](https://gcc.gnu.org/).
 ## GIS

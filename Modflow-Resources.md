@@ -1,6 +1,6 @@
 Groundwater contamination is one of the most pervasive environmental problems and is a key problem in the fate and transport of contaminants.  USGS MODFLOW is the preeminent groundwater model, we will use the 2005 build.  Install Modflow first, then the GUI.  Try to use the default program locations as this will make running the model easier.  
-- [Overview](https://water.usgs.gov/ogw/modflow/))
-- [Modflow-2005](https://water.usgs.gov/ogw/modflow/mf2005.html))
+- [Overview](https://water.usgs.gov/ogw/modflow/)
+- [Modflow-2005](https://water.usgs.gov/ogw/modflow/mf2005.html)
 - [Online guide](https://water.usgs.gov/ogw/modflow/MODFLOW-2005-Guide/)
 - [GUI Install](https://water.usgs.gov/nrp/gwsoftware/ModelMuse/ModelMuse.html)
 - [Diffusion model](https://hydro.geo.ua.edu/mt3d/index.htm)

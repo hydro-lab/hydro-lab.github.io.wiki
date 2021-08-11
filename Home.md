@@ -9,11 +9,14 @@ GitHub is the primary location for all lab communications.  There are two sides,
 - - 1.2 computer information (not data, computer programs, how to get started, etc.)  
 - - - 1.2.1 R  
 - - - 1.2.2 QGIS  
+- - - 1.2.3 Google EarthEngine  
 - - 1.3 data sources, how to analyze  
 - - - 1.3.1 ARM (Department of Energy)  
 - - - 1.3.2 GRACE/GRACE-FO (NASA)  
 - - - 1.3.3 GPM (NASA/JAXA)  
 - - - 1.3.4 DEM (NASA/NOAA/USGS)  
+- - - 1.3.5 Sentinal (ESA)  
+- - - 1.3.6 LandSat (USGS)  
 - - 1.4 field site information  
 - - 1.5 manuscript preparation  
 - - 1.6 lab safety  

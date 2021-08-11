@@ -5,6 +5,7 @@ Monday 10:00 ET, CERE Suite, Fisher Hall (Zoom when needed)
 ## Lab Communications  
 GitHub is the primary location for all lab communications.  There are two sides, an [internal](https://github.com/hydro-lab), this site, and [external](https://hydro-lab.github.io).  This repository, hydro-lab.github.io, runs the external website and the internal communications including the wiki.  Put all wiki pages in this repository according to the following organization:  
 - 1 all research related items  
+- - - 1.0.1 safety  
 - - 1.1 project-specifics (this information should be kept up-to-date and will be used to populate the external site)  
 - - 1.2 computer information (not data, computer programs, how to get started, etc.)  
 - - - 1.2.1 R  
@@ -19,7 +20,6 @@ GitHub is the primary location for all lab communications.  There are two sides,
 - - - 1.3.6 LandSat (USGS)  
 - - 1.4 field site information  
 - - 1.5 manuscript preparation  
-- - 1.6 lab safety  
 - 2 teaching information  
 - 3 service information  
 - - 3.1 organizations  

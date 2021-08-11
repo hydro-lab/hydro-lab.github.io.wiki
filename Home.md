@@ -1,11 +1,43 @@
-# Lab Management
-## Lab Communications  
-- GitHub: [https://github.com/hydro-lab](https://github.com/hydro-lab)  
-- - The primary repository for shared resources is this one, hydro-lab.github.io  
-- - This is also the repository for the lab website, [hydro-lab.github.io](https://hydro-lab.github.io)  
-- Discord
+# Lab Management  
 ## Lab Group Meetings  
-Monday 10:00 ET, CERE Suite, Fisher Hall (Zoom when needed)
-## Safety Data Sheets  
+Monday 10:00 ET, CERE Suite, Fisher Hall (Zoom when needed)  
+
+## Lab Communications  
+GitHub is the primary location for all lab communications.  There are twp sides, an [internal](https://github.com/hydro-lab), this site, and [external](https://hydro-lab.github.io).  This repository, hydro-lab.github.io, runs the external website and the internal communications including the wiki.  Put all wiki pages in this repository according to the following organization:  
+- 1 all research related items  
+- - 1.1 project-specifics (this information should be kept up-to-date and will be used to populate the external site)  
+- - 1.2 computer information (not data, computer programs, how to get started, etc.)  
+- - - 1.2.1 R  
+- - - 1.2.2 QGIS  
+- - 1.3 data sources, how to analyze  
+- - 1.4 field site information  
+- - 1.5 manuscript preparation  
+- - 1.6 lab safety  
+- 2 teaching information  
+- 3 service information  
+- - 3.1 organizations  
+
+## Website  
+The lab website is managed through this repository.  The pages are written in Markdown (.md) and uploaded to this repository; some pages may be written in hypertext markup language (.html), but please be careful with this format.  Be sure to update _data/pages.yml to keep the navigation up-to-date.  
+
+### Lab Blog  
+You are encouraged to make blog posts in the _posts folder.  The blog post **must** be named carefully: YYYY-MM-DD-short_name.md.  Each post must contain the following at the very top of the file:  
+> `---`  
+> title: <post title>  
+> layout: post  
+> author: <your first name>  
+> `---`
+
+Where you replace the <post title> and <your first name>; leave the "layout: post" intact.  
+
+## Style  
+In all media, proper scientific style should be used.  Although, there are great variations in style.  The following conventions should be used throughout, but especially external communications:
+- serial (or Oxford) commas should always be used, 
+- in-text citations should be used with the AGU-style citations, that is, name and year, as opposed to a superscript number 
+- for titles, Title Case should be used, all words should be capitalized with the exception of those with three or fewer letters, unless they are at the beginning of the title (use AGU/APA style guide for uncertainty, not AP, specifically, "from" should not be capitalized; 
+- "'s" should be used for all singular possessive, regardless of the last letter; 
+
+## Lab Safety  
+Everyone working in a lab or in the field should take the lab safety training online via Blackboard every year.  
 - [Fisher Database](https://www.fishersci.com/us/en/catalog/search/sdshome.html)  
 - [Lab inventory SDSs](https://duq.box.com/s/7tsi7zsttxt1rnrc97ljvwotnmend6ce)  

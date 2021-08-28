@@ -1,6 +1,15 @@
 # Lab Management  
 ## Lab Group Meetings  
-Monday 10:00 ET, CERE Suite, Fisher Hall (Zoom when needed)  
+Thursday 15:15 ET, alternate weeks,  
+Fisher Hall 214 (Zoom when needed)  
+### Schedule  
+|Time|Monday|Tuesday|Wednesday|Thursday|Friday|
+|---|---|---|---|---|---|
+|AM| | |15:00 SAST: WaterQ2 Meeting| | |
+|noon|13:00 ET Alanna| |13:00 ET Gabi| | |  
+|Early PM|14:00 ET Sophia| |14:00 ET Mackenzie| | |
+| |15:00 ET Mary Kate and Will|15:15 ET Jack| |15:15 ET Group Meeting| |
+|Late PM| |16:30 ET Marie| | | |  
 
 ## Lab Communications  
 GitHub is the primary location for all lab communications.  There are two sides, an [internal](https://github.com/hydro-lab), this site, and [external](https://hydro-lab.github.io).  This repository, hydro-lab.github.io, runs the external website and the internal communications including the wiki.  Put all wiki pages in this repository according to the following organization:  

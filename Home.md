@@ -11,6 +11,10 @@ Fisher Hall 214 (Zoom when needed)
 | |15:00 ET Mary Kate and Will|15:15 ET Jack| |15:15 ET Group Meeting| |
 |Late PM| |16:30 ET Marie| | | |  
 
+### Presentations  
+- 02 Sep Sophia  
+- 16 Sep Jack  
+
 ## Lab Communications  
 GitHub is the primary location for all lab communications.  There are two sides, an [internal](https://github.com/hydro-lab), this site, and [external](https://hydro-lab.github.io).  This repository, hydro-lab.github.io, runs the external website and the internal communications including the wiki.  Put all wiki pages in this repository according to the following organization:  
 - 1 all research related items  

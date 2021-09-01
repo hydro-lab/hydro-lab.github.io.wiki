@@ -6,7 +6,7 @@ Fisher Hall 214 (Zoom when needed)
 |Time|Monday|Tuesday|Wednesday|Thursday|Friday|
 |---|---|---|---|---|---|
 |AM| | |15:00 SAST: WaterQ2 Meeting| | |
-|noon|13:00 ET Alanna| |13:00 ET Gabi| | |  
+|midday|13:00 ET Alanna| |13:00 ET Gabi| | |  
 |Early PM|14:00 ET Sophia| |14:00 ET Mackenzie| | |
 | |15:00 ET Mary Kate and Will|15:15 ET Jack| |15:15 ET Group Meeting| |
 |Late PM| |16:30 ET Marie| | | |  

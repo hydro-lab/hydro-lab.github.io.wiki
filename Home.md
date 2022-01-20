@@ -1,19 +1,18 @@
 # Lab Management  
 ## Lab Group Meetings  
-Thursday 15:15 ET, alternate weeks,  
+To be scheduled, alternate weeks,  
 Fisher Hall 214 (Zoom when needed)  
 ### Schedule  
 |Time|Monday|Tuesday|Wednesday|Thursday|Friday|
 |---|---|---|---|---|---|
 |AM| | |15:00 SAST: WaterQ2 Meeting| | |
-|midday|13:00 ET Alanna| |13:00 ET Gabi| | |  
-|Early PM|14:00 ET Sophia| |14:00 ET Mackenzie| | |
-| |15:00 ET Mary Kate and Will|15:15 ET Jack| |15:15 ET Group Meeting| |
-|Late PM| |16:30 ET Marie| | | |  
+|midday| | | | | |  
+|Early PM| | | | | |
+| | | | | | |
+|Late PM| | | | | |  
 
 ### Presentations  
-- 02 Sep Sophia  
-- 16 Sep Jack  
+  
 
 ## Lab Communications  
 GitHub is the primary location for all lab communications.  There are two sides, an [internal](https://github.com/hydro-lab), this site, and [external](https://hydro-lab.github.io).  This repository, hydro-lab.github.io, runs the external website and the internal communications including the wiki.  Put all wiki pages in this repository according to the following organization:  
@@ -31,6 +30,7 @@ GitHub is the primary location for all lab communications.  There are two sides,
 - - - 1.3.4 DEM (NASA/NOAA/USGS)  
 - - - 1.3.5 Sentinal (ESA)  
 - - - 1.3.6 LandSat (USGS)  
+- - - 1.3.7 Planet Labs  
 - - 1.4 field site information  
 - - 1.5 manuscript preparation  
 - 2 teaching information  

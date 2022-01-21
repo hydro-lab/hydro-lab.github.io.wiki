@@ -31,6 +31,7 @@ GitHub is the primary location for all lab communications.  There are two sides,
 - - - 1.3.5 Sentinal (ESA)  
 - - - 1.3.6 LandSat (USGS)  
 - - - 1.3.7 Planet Labs  
+- - - 1.3.9 GIS Data  
 - - 1.4 field site information  
 - - 1.5 manuscript preparation  
 - 2 teaching information  

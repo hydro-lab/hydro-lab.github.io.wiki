@@ -60,7 +60,12 @@ In all media, proper scientific style should be used.  Although, there are great
 - for titles, Title Case should be used, all words should be capitalized with the exception of those with three or fewer letters, unless they are at the beginning of the title (use AGU/APA style guide for uncertainty, not AP, specifically, "from" should not be capitalized; 
 - "'s" should be used for all singular possessive, regardless of the last letter; 
 
+## International Work  
+Duquesne University [International Travel Registration](https://duq-oip.terradotta.com/index.cfm?FuseAction=Students.Apply&Program_ID=40262)  
+United Healthcare Global [Insurance](https://www.uhcsafetrip.com/)  
+
 ## Lab Safety  
 Everyone working in a lab or in the field should take the lab safety training online via Blackboard every year.  
 - [Fisher Database](https://www.fishersci.com/us/en/catalog/search/sdshome.html)  
 - [Lab inventory SDSs](https://duq.box.com/s/7tsi7zsttxt1rnrc97ljvwotnmend6ce)  
+

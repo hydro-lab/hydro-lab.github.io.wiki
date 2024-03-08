@@ -15,7 +15,7 @@ Fisher Hall 214 (Zoom when needed)
   
 
 ## Lab Communications  
-GitHub is the primary location for all lab communications.  There are two sides, an [internal](https://github.com/hydro-lab), this site, and [external](https://hydro-lab.github.io).  This repository, hydro-lab.github.io, runs the external website and the internal communications including the wiki.  Put all wiki pages in this repository according to the following organization:  
+GitHub is the primary location for all lab communications.  There are two sides, an [internal](https://github.com/hydro-lab), this site, and [external](https://hydro-lab.github.io).  This repository, hydro-lab.github.io, runs the external website and the internal communications including the wiki.  In a private repository, there is a [lab group discussion board](https://github.com/hydro-lab/Discussion/discussions).  Put all wiki pages in this repository according to the following organization:  
 - 1 all research related items  
 - - - 1.0.1 safety  
 - - 1.1 project-specifics (this information should be kept up-to-date and will be used to populate the external site)  
@@ -68,4 +68,14 @@ United Healthcare Global [Insurance](https://www.uhcsafetrip.com/)
 Everyone working in a lab or in the field should take the lab safety training online via Blackboard every year.  
 - [Fisher Database](https://www.fishersci.com/us/en/catalog/search/sdshome.html)  
 - [Lab inventory SDSs](https://duq.box.com/s/7tsi7zsttxt1rnrc97ljvwotnmend6ce)  
+
+## Thesis Information  
+Thesis research is a key component of scientific and engineering training.  Below are some important forms and resources.  The thesis starts with a proposal, which should be an element of the graduate writing class taken in the first semester (this is not the only component of this course).  I ask that the proposal be in the spirit of an [NSF proposal](https://new.nsf.gov/policies/pappg) including a CV (but not necessarily budget or other management documents).  While your proposal must be a maximum of 15 pages, it will likely be shorter.  By the start of your second semester, it is best if you have formed your [graduate committee](https://duq.box.com/s/bfnnbi88b7tm0u20bwj0yys0oipf6vo8).  
+
+For your defense and thesis document, please see the following resources:  
+- [Library ETD page](https://guides.library.duq.edu/etd)  
+- [Thesis template](https://duq.box.com/s/oucg02l2t0wkxwcu4v8gpnj00u2ly26g)  
+- [Defense approval](https://duq.box.com/s/7i85itx44cewwzmies7u1kwomic9x4ld)  
+- Also be sure to bring a copy of your signature page to the defense, although it is not uncommon to sign this after the document is complete.  
+
 

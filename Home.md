@@ -1,7 +1,5 @@
 # Lab Management  
 ## Lab Group Meetings  
-To be scheduled, alternate weeks,  
-Fisher Hall 214 (Zoom when needed)  
 ### Schedule  
 |Time|Monday|Tuesday|Wednesday|Thursday|Friday|
 |---|---|---|---|---|---|
@@ -60,7 +58,10 @@ In all media, proper scientific style should be used.  Although, there are great
 - for titles, Title Case should be used, all words should be capitalized with the exception of those with three or fewer letters, unless they are at the beginning of the title (use AGU/APA style guide for uncertainty, not AP, specifically, "from" should not be capitalized; 
 - "'s" should be used for all singular possessive, regardless of the last letter; 
 
-## International Work  
+## Travel  
+[Reimbursements](https://duq.box.com/s/x5959wkgbltkyvnismuampdgahbegtj3)  
+
+### International Work  
 Duquesne University [International Travel Registration](https://duq-oip.terradotta.com/index.cfm?FuseAction=Students.Apply&Program_ID=40262)  
 United Healthcare Global [Insurance](https://www.uhcsafetrip.com/)  
 
